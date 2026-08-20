@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Glycolysis - Fischer Projection Pathway</title>
+	<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+	<main class="slide">
+		<header class="header">
+			<div>
+				<div class="kicker">Cellular Respiration | Cytoplasm</div>
+				<h1 class="title">Glycolysis</h1>
+			</div>
+			<p class="description">The 10-step pathway that converts one glucose molecule into two pyruvate molecules while generating ATP and NADH.</p>
+		</header>
+
+		<section class="pathway" aria-label="Ten-step glycolysis pathway">
+			<div class="row top-row">
+				<article class="compound-box"><div class="fischer"><span class="vertical"></span><span class="top">CHO</span><span class="cross c1"><b class="left">H</b><b class="right oh">OH</b></span><span class="cross c2"><b class="left oh">OH</b><b class="right">H</b></span><span class="cross c3"><b class="left">H</b><b class="right oh">OH</b></span><span class="cross c4"><b class="left">H</b><b class="right oh">OH</b></span><span class="bottom">CH<sub>2</sub>OH</span></div><h2>Glucose</h2><p class="enzyme">Hexokinase</p><p class="energy">ATP &rarr; ADP</p></article>
+				<div class="arrow"><span>STEP 1</span><i></i></div>
+				<article class="compound-box"><div class="fischer"><span class="vertical"></span><span class="top">CHO</span><span class="cross c1"><b class="left">H</b><b class="right oh">OH</b></span><span class="cross c2"><b class="left oh">OH</b><b class="right">H</b></span><span class="cross c3"><b class="left">H</b><b class="right oh">OH</b></span><span class="cross c4"><b class="left">H</b><b class="right oh">OH</b></span><span class="bottom phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span></div><h2>Glucose-6-Phosphate</h2><p class="enzyme">Phosphoglucose isomerase</p></article>
+				<div class="arrow"><span>STEP 2</span><i></i></div>
+				<article class="compound-box"><div class="fischer"><span class="vertical"></span><span class="top">CH<sub>2</sub>OH</span><span class="carbonyl-center">C=O</span><span class="cross c2"><b class="left oh">OH</b><b class="right">H</b></span><span class="cross c3"><b class="left">H</b><b class="right oh">OH</b></span><span class="cross c4"><b class="left">H</b><b class="right oh">OH</b></span><span class="bottom phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span></div><h2>Fructose-6-Phosphate</h2><p class="enzyme">Phosphofructokinase-1</p><p class="energy">ATP &rarr; ADP</p></article>
+				<div class="arrow"><span>STEP 3</span><i></i></div>
+				<article class="compound-box"><div class="fischer"><span class="vertical"></span><span class="top phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span><span class="carbonyl-center">C=O</span><span class="cross c2"><b class="left oh">OH</b><b class="right">H</b></span><span class="cross c3"><b class="left">H</b><b class="right oh">OH</b></span><span class="cross c4"><b class="left">H</b><b class="right oh">OH</b></span><span class="bottom phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span></div><h2>Fructose-1,6-<br>Bisphosphate</h2><p class="enzyme">Aldolase</p></article>
+				<div class="arrow"><span>STEP 4</span><i></i></div>
+				<div class="split-area"><strong>3-carbon split</strong><div class="split-arrow">&#8621;<br>&#8620;</div><em>Triosephosphate<br>isomerase</em></div>
+			</div>
+			<div class="split-products">
+				<article class="compound-box small"><div class="fischer compact"><span class="vertical"></span><span class="top">CH<sub>2</sub>OH</span><span class="carbonyl-center">C=O</span><span class="bottom phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span></div><h2>Dihydroxyacetone<br>phosphate</h2></article>
+				<article class="compound-box small"><div class="fischer compact"><span class="vertical"></span><span class="top">CHO</span><span class="cross c1"><b class="left">H</b><b class="right oh">OH</b></span><span class="bottom phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span></div><h2>Glyceraldehyde-<br>3-Phosphate</h2><p class="enzyme">Glyceraldehyde-3-<br>phosphate kinase</p><p class="energy">NAD<sup>+</sup> + Pi &rarr; NADH</p></article>
+			</div>
+			<div class="row lower-row">
+				<article class="compound-box"><div class="mini-structure">COO<sup>-</sup><br>|<br>C = O<br>|<br>CH<sub>3</sub></div><h2>Pyruvate</h2></article>
+				<div class="arrow"><span>STEP 10</span><i></i></div>
+				<article class="compound-box"><div class="mini-structure">COO<sup>-</sup><br>|<br>C = C<br>| &nbsp;&nbsp; |<br>OPO<sub>3</sub><sup>2-</sup> &nbsp; H</div><h2>Phosphoenolpyruvate</h2><p class="enzyme">Pyruvate kinase</p><p class="energy">ADP &rarr; ATP</p></article>
+				<div class="arrow"><span>STEP 9</span><i></i></div>
+				<article class="compound-box"><div class="fischer compact"><span class="vertical"></span><span class="top">COO<sup>-</sup></span><span class="cross c1"><b class="left phosphate">OPO<sub>3</sub><sup>2-</sup></b><b class="right">H</b></span><span class="bottom">CH<sub>2</sub>OH</span></div><h2>2-Phosphoglycerate</h2><p class="enzyme">Enolase</p><p class="energy">- H<sub>2</sub>O</p></article>
+				<div class="arrow"><span>STEP 8</span><i></i></div>
+				<article class="compound-box"><div class="fischer compact"><span class="vertical"></span><span class="top">COO<sup>-</sup></span><span class="cross c1"><b class="left">H</b><b class="right oh">OH</b></span><span class="bottom phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span></div><h2>3-Phosphoglycerate</h2><p class="enzyme">Phosphoglycerate mutase</p></article>
+				<div class="arrow"><span>STEP 7</span><i></i></div>
+				<article class="compound-box"><div class="fischer compact"><span class="vertical"></span><span class="top phosphate">CO-OPO<sub>3</sub><sup>2-</sup></span><span class="cross c1"><b class="left">H</b><b class="right oh">OH</b></span><span class="bottom phosphate">CH<sub>2</sub>OPO<sub>3</sub><sup>2-</sup></span></div><h2>1,3-Bisphosphoglycerate</h2><p class="enzyme">Phosphoglycerate kinase</p><p class="energy">ADP &rarr; ATP</p></article>
+			</div>
+		</section>
+
+		<aside class="yield"><strong>NET YIELD PER GLUCOSE</strong><div><b>ATP</b> - 2</div><div><b>NADH</b> - 2</div><div><b>PYRUVATE</b> - 2</div></aside>
+		<footer>10 enzyme-catalyzed reactions | Cytoplasm</footer>
+	</main>
+	<script src="script.js?v=2"></script>
+</body>
+</html>
